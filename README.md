@@ -45,7 +45,6 @@ jyotigarg-source/
 │
 ├── index.html       # Main portfolio webpage
 ├── README.md        # Repository documentation
-└── assets/          # Website assets (if applicable)
 ```
 
 ## 🚀 Technologies Used
